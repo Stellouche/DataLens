@@ -1,0 +1,33 @@
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+.npm-cache/
+.runtime/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+.pypirc
+.vscode/
+.idea/
+
+# Logs, scratch files and OS metadata
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+.DS_Store
+Thumbs.db

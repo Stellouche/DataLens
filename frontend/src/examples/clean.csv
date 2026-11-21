@@ -1,0 +1,9 @@
+reference,product,quantity,unit_price
+P001,Notebook,12,3.50
+P002,Pencil,50,0.80
+P003,Folder,8,4.20
+P004,Stapler,5,8.40
+P005,Marker,16,1.90
+P006,Ruler,10,2.10
+P007,Envelope,24,0.75
+P008,Label,20,1.30
