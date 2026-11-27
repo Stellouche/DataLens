@@ -5,6 +5,7 @@ coverage/
 *.tsbuildinfo
 .npm-cache/
 .runtime/
+.vercel/
 .venv/
 venv/
 __pycache__/
